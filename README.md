@@ -1,2 +1,3 @@
-# AI-foundation-
-Start from scratch AI foundation
+# AI-foundation!
+
+## Start from scratch AI foundation
